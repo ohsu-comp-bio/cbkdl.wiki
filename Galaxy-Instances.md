@@ -1,5 +1,5 @@
 # Galaxy instances
-Description: These are the galaxy instances currently hosted at OHSU. Instances are maintained by the Knight Diagnostics Laboratory and Goecks Lab.
+**Description**: These are the galaxy instances currently hosted at OHSU. Instances are maintained by the Knight Diagnostics Laboratory and Goecks Lab.
 
 ## Clinical Galaxy Instances
 - [Exaclinical](https://exaclinical.ohsu.edu/galaxy)
