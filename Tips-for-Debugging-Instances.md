@@ -9,7 +9,7 @@ __*What do the logs say?*__
 
 In most cases, the answer to the problem is captured in the logs. The galaxy logs are written in the galaxy root directory or `log` subdirectory. The log files will be named: `uwsgi.log`, `zergling*.log`, `toolshed.log`, `handler*.log`. 
 
-In rare cases, the galaxy logs may not capture an error that is occurring. For example, if nginx cannot find static content, the error usually appears in the nginx logs instead. For `galaxy2`, the nginx logs can be found at `/var/log/nginx/*.log`
+In rare cases, the galaxy logs may not capture an error that is occurring. For example, if nginx cannot find static content, the error usually appears in the nginx logs instead. For most VMs, the nginx logs can be found at `/var/log/nginx/*.log`
 
 __*What processes are running*__  
 
