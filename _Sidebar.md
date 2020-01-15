@@ -1,13 +1,26 @@
 # [**Home**](https://github.com/ohsu-comp-bio/cbkdl/wiki)
 
 # **Galaxy**
+
+## **General Topics**
+
 - [Galaxy Instances](https://github.com/ohsu-comp-bio/cbkdl/wiki/Galaxy-Instances)
 - [General Maintenance](https://github.com/ohsu-comp-bio/cbkdl/wiki/General-Galaxy-Maintenance)
+- [Updates](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Updating)
 - [Supervisor](https://github.com/ohsu-comp-bio/cbkdl/wiki/Supervisor)
 - [Zerg Mode](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Special-configuration)
 - [Custom Tools](https://github.com/ohsu-comp-bio/cbkdl/wiki/Managing-Custom-Tools-in-Galaxy)
 - [Debugging Tips](https://github.com/ohsu-comp-bio/cbkdl/wiki/Tips-for-Debugging-Instances)
 - [Creating a New Instance](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Creating-New-Instances)
+
+## **Clinical Instances**
+- [Failed Run Cleanup](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Cleaning-Up-Datasets-From-Failed-Runs)
+- [Parentage](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Parentage)
+- [Cap Samples](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Processing-CAP-Samples)
+- [Reflex Tests](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Reflex-Add-on-Test)
+- [Run Restarts](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Restart-a-Run-From-Partial-SampleSheet)
+
+## **Research Instances**
 
 # **Conda**
 - [Installation and Use](https://github.com/ohsu-comp-bio/cbkdl/wiki/Installing-and-Using-Conda)
