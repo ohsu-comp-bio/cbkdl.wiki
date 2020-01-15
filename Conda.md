@@ -82,12 +82,14 @@ I don't think this one is necessary but I'm including it because some packages h
 IF %ERRORLEVEL% NEQ 0 exit 1
 ~
 ```
+
+Building
+______________________________
 *Must build in Linux64*
 - Option 1: build in exacloud/exaclinical
 - Option 2: build in Docker
 
-Run Docker container for building with linux64 
-______________________________
+###Run Docker container for building with linux64 
 
 
 ```bash
@@ -100,15 +102,13 @@ git clone https://github.com/patterja/conda_recipes
 Install conda, anaconda-client in docker container
 ______________________________
 
-## Install conda
+### Install conda
 
 ```bash
 conda install anaconda-client
 conda install conda-build
 ```
-
-
-# Build
+### Build command
 
 ```bash
 conda build .
@@ -139,7 +139,7 @@ Total disk usage observed (not including envs): 1.2K
 ```
 
 
-### Can install manually
+### Installing locally (if you want to test and do a manual install)
 Do so by running 
 ```bash
 conda install --use-local </path/to/package.tar.bz2>
@@ -173,8 +173,8 @@ Uploading file "ohsu-comp-bio/kbmtl/0.1.0/linux-64/kbmtl-0.1.0-r35_0.tar.bz2"
 Upload complete
 ```
 
-# Upload to anaconda ohsu-comp-bio
-
+Upload to anaconda ohsu-comp-bio
+______________________________
 Final step is to upload to the ohsu-comp-bio repo:
 
 
