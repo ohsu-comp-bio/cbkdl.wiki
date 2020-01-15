@@ -12,11 +12,11 @@ Examples of compbio packages: https://github.com/ohsu-comp-bio/conda_recipes.
 You create a recipe which includes the build.sh and meta.yaml files. You can push those to the repo above or keep in the repo with your package. Then build the recipe, and push to https://anaconda.org/ohsu-comp-bio/dashboard
 
 
-The Files
+##The Files
 _________
 
 
-## build.sh
+### build.sh
 
 
 * $PREFIX is a conda reserved variable
@@ -43,7 +43,7 @@ build.sh can also be simply
 mkdir -p $PREFIX/bin
 cp galaxy_tools/tcrSeq/remove.spikes/remove.spikes.R $PREFIX/bin`
 ```
-## meta.yaml
+### meta.yaml
 
 * make sure the git_url is the same as if you were cloning it
 * Not sure yet how to know exactly what R version is required. I tried 3.5.0 and it failed, so then did 3.4.1
@@ -74,7 +74,7 @@ about:
   summary: Kernalized Baysian Multi-task Transfer Learning from breast cancer cell lines
 ```
 
-## bld.bat
+### bld.bat
 I don't think this one is necessary but I'm including it because some packages have it
 
 ```
@@ -83,7 +83,7 @@ IF %ERRORLEVEL% NEQ 0 exit 1
 ~
 ```
 
-Building
+##Building
 ______________________________
 _Must build in Linux64_
 - Option 1: build in exacloud/exaclinical
@@ -173,7 +173,7 @@ Uploading file "ohsu-comp-bio/kbmtl/0.1.0/linux-64/kbmtl-0.1.0-r35_0.tar.bz2"
 Upload complete
 ```
 
-Upload to anaconda ohsu-comp-bio
+##Upload to anaconda ohsu-comp-bio
 ______________________________
 Final step is to upload to the ohsu-comp-bio repo:
 
