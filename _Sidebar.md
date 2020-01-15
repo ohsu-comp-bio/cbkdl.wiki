@@ -2,6 +2,7 @@
 
 # **Galaxy**
 - [Galaxy Instances](https://github.com/ohsu-comp-bio/cbkdl/wiki/Galaxy-Instances)
+- [General Maintenance](https://github.com/ohsu-comp-bio/cbkdl/wiki/General-Galaxy-Maintenance)
 - [Supervisor](https://github.com/ohsu-comp-bio/cbkdl/wiki/Supervisor)
 - [Custom Tools](https://github.com/ohsu-comp-bio/cbkdl/wiki/Managing-Custom-Tools-in-Galaxy)
 - [Debugging Tips](https://github.com/ohsu-comp-bio/cbkdl/wiki/Tips-for-Debugging-Instances)
