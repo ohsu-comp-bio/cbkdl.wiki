@@ -85,11 +85,11 @@ IF %ERRORLEVEL% NEQ 0 exit 1
 
 Building
 ______________________________
-*Must build in Linux64*
+_Must build in Linux64_
 - Option 1: build in exacloud/exaclinical
 - Option 2: build in Docker
 
-###Run Docker container for building with linux64 
+### Run Docker container for building with linux64 
 
 
 ```bash
