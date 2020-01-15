@@ -1,1 +1,1 @@
-Welcome to the CBKDL wiki!
+Welcome to the CBKDL Informatics Wiki!
