@@ -8,6 +8,7 @@
 - [General Maintenance](https://github.com/ohsu-comp-bio/cbkdl/wiki/General-Galaxy-Maintenance)
 - [Updates](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Updating)
 - [Supervisor](https://github.com/ohsu-comp-bio/cbkdl/wiki/Supervisor)
+- [Postgres](https://github.com/ohsu-comp-bio/clinglxy-config/wiki/Remote-Postgres-Setup-(CentOS-7))
 - [Zerg Mode](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Special-configuration)
 - [Custom Tools](https://github.com/ohsu-comp-bio/cbkdl/wiki/Managing-Custom-Tools-in-Galaxy)
 - [Debugging Tips](https://github.com/ohsu-comp-bio/cbkdl/wiki/Tips-for-Debugging-Instances)
