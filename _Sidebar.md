@@ -6,6 +6,7 @@
 - [Supervisor](https://github.com/ohsu-comp-bio/cbkdl/wiki/Supervisor)
 - [Custom Tools](https://github.com/ohsu-comp-bio/cbkdl/wiki/Managing-Custom-Tools-in-Galaxy)
 - [Debugging Tips](https://github.com/ohsu-comp-bio/cbkdl/wiki/Tips-for-Debugging-Instances)
+- [Creating a New Instance](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Creating-New-Instances)
 
 # **Conda**
 - [Installation and Use](https://github.com/ohsu-comp-bio/cbkdl/wiki/Installing-and-Using-Conda)
