@@ -12,7 +12,7 @@ Examples of compbio packages: https://github.com/ohsu-comp-bio/conda_recipes.
 You create a recipe which includes the build.sh and meta.yaml files. You can push those to the repo above or keep in the repo with your package. Then build the recipe, and push to https://anaconda.org/ohsu-comp-bio/dashboard
 
 
-##The Files
+## The Files
 _________
 
 
@@ -83,7 +83,7 @@ IF %ERRORLEVEL% NEQ 0 exit 1
 ~
 ```
 
-##Building
+## Building
 ______________________________
 _Must build in Linux64_
 - Option 1: build in exacloud/exaclinical
@@ -173,7 +173,7 @@ Uploading file "ohsu-comp-bio/kbmtl/0.1.0/linux-64/kbmtl-0.1.0-r35_0.tar.bz2"
 Upload complete
 ```
 
-##Upload to anaconda ohsu-comp-bio
+## Upload to anaconda ohsu-comp-bio
 ______________________________
 Final step is to upload to the ohsu-comp-bio repo:
 
