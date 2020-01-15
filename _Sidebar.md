@@ -1,6 +1,7 @@
 # [**Home**](https://github.com/ohsu-comp-bio/cbkdl/wiki)
 
 # **Galaxy**
+- [Galaxy Instances](https://github.com/ohsu-comp-bio/cbkdl/wiki/Galaxy-Instances)
 - [Managing Custom Tools in Galaxy](https://github.com/ohsu-comp-bio/cbkdl/wiki/Managing-Custom-Tools-in-Galaxy)
 
 # **Conda**
