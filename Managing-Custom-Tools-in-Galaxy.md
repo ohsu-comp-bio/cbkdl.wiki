@@ -77,7 +77,10 @@ Create and Upload tool to shed:
 ```
 planemo shed_create --shed_target galaxy2shed
 ```
-
+Update an existing toolshed by pushing to repo running this
+```
+planemo shed_update --shed_target galaxy2shed
+```
 More docs for [.shed.yaml file](https://planemo.readthedocs.io/en/latest/standards/docs/best_practices/shed_yml.html).
 
 # Conda Envs for Private Git Repos <a name="conda_private_repos"></a>
