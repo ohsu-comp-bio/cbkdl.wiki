@@ -69,7 +69,9 @@ repositories:
       - tool_data_table_conf.xml.sample
       - tool-data/all_fasta.loc.sample
 ```
-Lint tool:
+Lint tool. 
+For this 'bare-minimum' local toolshed it's okay if "Failed linting". Warnings are okay too, like ".. WARNING: No tests found, most tools should define test cases." Just make sure there were no ERRORS. 
+This is probably not the case for Galaxy Toolshed. 
 ```
 planemo shed_lint --tools
 ```
