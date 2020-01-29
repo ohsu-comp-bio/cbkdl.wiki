@@ -26,3 +26,6 @@
 # **Conda**
 - [Installation and Use](https://github.com/ohsu-comp-bio/cbkdl/wiki/Installing-and-Using-Conda)
 - [Building Packages](https://github.com/ohsu-comp-bio/cbkdl/wiki/Building-Custom-Conda-Packages)
+
+# **Tools**
+- [Finicky Tools](https://github.com/ohsu-comp-bio/cbkdl/wiki/Finicky-Tools)
