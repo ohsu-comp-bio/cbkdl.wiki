@@ -1,5 +1,5 @@
 ## Drug Prediction Report
-The drug prediction report uses LaTex to generate PDF reports. Installation of the necessary dependencies is tricky with conda alone.
+The [drug prediction report](https://github.com/ohsu-comp-bio/compbio-galaxy-wrappers/tree/master/drug_prediction_report) uses LaTex to generate PDF reports. Installation of the necessary dependencies is tricky with conda alone.
 
 The R TinyTeX package is a two-step installation. Conda can install the basic package, but the developers of the conda recipe intentionally leave out the "second-step" since it is not required in all cases. See [this](https://github.com/conda-forge/r-tinytex-feedstock/issues/5). Some people commenting on this thread indicate a solution would be to install `texlive-core` using conda. However, that conda package is also incomplete in automatically installing all dependencies (see [here](https://github.com/conda-forge/texlive-core-feedstock/issues/19)).
 
