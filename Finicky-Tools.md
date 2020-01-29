@@ -25,6 +25,6 @@ source ${conda_home}/bin/activate $env_name
 
 TinyTeX installation uses the HOME variable to define the installation location; while there is a `dir` argument, it does not properly install. Also note, the installation will complain about an error (although I can’t find one in the logs). However, the installation is complete enough for creating our reports
 ```
-export HOME=“${conda_home}/envs/${env_name}”
+export HOME="${conda_home}/envs/${env_name}"
 Rscript -e "tinytex::install_tinytex()"
 ```
