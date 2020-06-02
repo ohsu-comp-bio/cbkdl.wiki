@@ -13,6 +13,7 @@
 - [Custom Tools](https://github.com/ohsu-comp-bio/cbkdl/wiki/Managing-Custom-Tools-in-Galaxy)
 - [Debugging Tips](https://github.com/ohsu-comp-bio/cbkdl/wiki/Tips-for-Debugging-Instances)
 - [Creating a New Instance](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Creating-New-Instances)
+- [NRPE Configuration](https://github.com/ohsu-comp-bio/cbkdl/wiki/NRPE-Configuraiton-CentOS-7)
 
 ## **Clinical Instances**
 - [Failed Run Cleanup](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Cleaning-Up-Datasets-From-Failed-Runs)
