@@ -20,6 +20,7 @@
 - [Cap Samples](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Processing-CAP-Samples)
 - [Reflex Tests](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Reflex-Add-on-Test)
 - [Run Restarts](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Restart-a-Run-From-Partial-SampleSheet)
+- [Clinical Workflow Changes](https://github.com/ohsu-comp-bio/cbkdl/wiki/Making-Changes-to-a-Clinical-Workflow)
 
 ## **Research Instances**
 
