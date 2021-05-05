@@ -5,6 +5,7 @@
 
 ### In the container.
 * Something like: `docker exec -it systemd-ubuntu-data bash`
+* `docker cp GeoMxNGSPipeline_Linux_2.0.0.16.zip systemd-ubuntu-data:/var`
 * apt-get update
 * apt-get install unzip
 * run GeoMx installer
