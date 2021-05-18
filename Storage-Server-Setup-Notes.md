@@ -40,5 +40,9 @@ rsyncd profiles recognized IPs
 
 possible firewall issues
 
+### Testing
+
+replicate TEST directory, attempt to start workflows to cgd_next
+
 
 
