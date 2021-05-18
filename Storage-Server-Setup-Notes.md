@@ -34,4 +34,11 @@ uncomment LogFile /var/log/clamd.scan
 
 mkdir /var/log/clamd_scan (why?)
 
+### ACC requests
+
+rsyncd profiles recognized IPs
+
+possible firewall issues
+
+
 
