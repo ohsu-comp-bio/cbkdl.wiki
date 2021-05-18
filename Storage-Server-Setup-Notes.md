@@ -1,4 +1,4 @@
-Khan has notes covering CentOS setup, and samba.
+Khan has notes covering CentOS setup, and samba. (How To Build a Storage Server - letaw edits.docx)
 
 NRPE config
 
@@ -17,3 +17,21 @@ tar xvzf getent-0.2.tar.gz
 edit setup.py (change file to open, yum version does not install)
 
 python setup.py install
+
+### clamav
+
+yum install clamav clamd
+
+emacs freshclam.conf 
+
+uncomment `UpdateLogFile /var/log/freshclam.log`
+
+freshclam
+
+emacs /etc/clamd.d/scan.conf 
+
+uncomment LogFile /var/log/clamd.scan
+
+mkdir /var/log/clamd_scan (why?)
+
+
