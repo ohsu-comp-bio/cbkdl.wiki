@@ -25,6 +25,9 @@ Define plugins to be utilized, by adding additional config file to nrpe.cfg incl
 
 `sudo firewall-cmd --reload`
 
+### Service Config
+Make sure to add the services you want in to `/etc/nrpe.d`. Ours go in a file called `nrpe-basic-services.cfg`.
+
 ### Additional Resources:
 [Nagios Core Installing on CentOS 7](https://assets.nagios.com/downloads/nagioscore/docs/Nagios-Core-Installing-On-Centos7.pdf)
 
