@@ -14,6 +14,7 @@
 - [Debugging Tips](https://github.com/ohsu-comp-bio/cbkdl/wiki/Tips-for-Debugging-Instances)
 - [Creating a New Instance](https://github.com/ohsu-comp-bio/exacloud_galaxy/wiki/Creating-New-Instances)
 - [NRPE Configuration](https://github.com/ohsu-comp-bio/cbkdl/wiki/NRPE-Configuration-CentOS-7)
+- [KDLGalaxySupport](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Error-Resolution-Current-Issues)
 
 ## **Clinical Instances**
 - [Failed Run Cleanup](https://github.com/ohsu-comp-bio/galaxy_wf_gen/wiki/Cleaning-Up-Datasets-From-Failed-Runs)
