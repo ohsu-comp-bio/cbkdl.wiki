@@ -10,6 +10,13 @@
 1. In the README file, add an entry that gives a quick synopsis of the change that was made for this particular version.
 1. Workflow changes will be scheduled and pushed to the production _clinglxy_ instance at a future time.
 
+***clinglxy***
+1. Import the .ga file via the workflows interface.
+1. Remove the "imported from" portion of the workflow name.
+1. Check to make sure all of the tools have been properly imported by going to the edit workflow interface.  If they have not, a Galaxy zergling handoff may be needed (eg. supervisorctl start the zergling that is not running).
+1. Publish the workflow.
+1. Test, of course!
+
 ***Ephemeris***
 
 In order to provide quick and easy reinstallation of tools in case of disaster, we will also maintain a yml file describing toolshed inputs to each workflow.
