@@ -17,8 +17,8 @@ In order to provide quick and easy reinstallation of tools in case of disaster, 
 * Deploy galaxy-workflows repo to your dev server (la-forge).
 * Install ephemeris (available on conda).
 * Use `workflow-to-tools -w Galaxy-Workflow-<WORKFLOW_NAME>.ga -o Galaxy-Workflow-<WORKFLOW_NAME>.yml -l <WORKFLOW_NAME_NO_VERSION>` to grab all yml tool definitions from workflow ga file.
-* Use `shed-tools install -t Galaxy-Workflow-<WORKFLOW_NAME>.yml -g <GALAXY_INSTANCE_URL>` to push toolshed installations automatically.
 * Paste only the tool definition entries from the yml file contents in ephemeris/clinglxy_toolshed_tools.yml.  Label section according to conventions in that file.
 * Commit those changes to repo.
+* Use `shed-tools install -t clinglxy_toolshed_tools.yml -g <GALAXY_INSTANCE_URL>` to push toolshed installations automatically.
 
 This should be done for each new workflow, or version upgrade of workflow.
