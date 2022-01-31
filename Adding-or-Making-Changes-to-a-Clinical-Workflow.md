@@ -15,6 +15,7 @@
 1. Remove the "imported from" portion of the workflow name.
 1. Check to make sure all of the tools have been properly imported by going to the edit workflow interface.  If they have not, a Galaxy zergling handoff may be needed (eg. supervisorctl start the zergling that is not running).
 1. Publish the workflow.
+1. Don't forget to create a data library with your input files.
 1. Test, of course!
 
 ***Ephemeris***
