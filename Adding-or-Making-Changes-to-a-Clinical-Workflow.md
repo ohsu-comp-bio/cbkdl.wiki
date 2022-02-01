@@ -4,6 +4,9 @@
 1. Clone https://github.com/ohsu-comp-bio/galaxy-workflows
 1. In the _clinglxydev_ Galaxy instance, make a copy of the published workflow you wish to update, and increment the version number accordingly using the "Rename" option.
 1. When testing the workflow, you may need to unpublish the previous version of the workflow you are working on, especially if you are utilizing the automated workflow generation tool.
+    * For automated workflow generation, add the input files for the workflow as a new folder in Galaxy: Shared Data | Data Libraries | AUTO_RESOURCES
+         * For large zipped reference VCFs, add to `/home/groups/clinical/clinglxydev/installed/galaxy_resources/vcf` and link directly from the server instead of copying into the galaxy file system: In the newly created workflow resource folder, Datasets | from Path (check "Link files instead of copying", enter full path of the vcf and select the appropriate file type under Type eg vcf_bgzip), and click Import
+         * Note: for some reference vcfs, we may need to split multiple alternate alleles and vt normalize
 1. After the workflow has been tested, and you are satisfied with the changes, you can replace the previously published version with this version.
 1. From the "Published workflows" menu option, save a copy of this workflow file.
 1. Place the file in the appropriate galaxy-workflows repository workflow directory, and add/commit the new file.
