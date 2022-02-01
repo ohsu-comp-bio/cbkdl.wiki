@@ -7,7 +7,7 @@
     * For automated workflow generation, add the input files for the workflow as a new folder in Galaxy: Shared Data | Data Libraries | AUTO_RESOURCES
          * For large zipped reference VCFs, add to `/home/groups/clinical/clinglxydev/installed/galaxy_resources/vcf` and link directly from the server instead of copying into the galaxy file system: In the newly created workflow resource folder, Datasets | from Path (check "Link files instead of copying", enter full path of the vcf and select the appropriate file type under Type eg vcf_bgzip), and click Import
          * Note: for some reference vcfs, we may need to split multiple alternate alleles and vt normalize
-    * In CGD dev, make sure that the new panel is included: Illumina Tech | Sequencing Panel
+    * In CGD dev, make sure that the new panel is included under Sequencing Panel (Illumina Tech | Sequencing Panel) and Ordered Test (Illumina Tech | Ordered Test)
 1. After the workflow has been tested, and you are satisfied with the changes, you can replace the previously published version with this version.
 1. From the "Published workflows" menu option, save a copy of this workflow file.
 1. Place the file in the appropriate galaxy-workflows repository workflow directory, and add/commit the new file.
