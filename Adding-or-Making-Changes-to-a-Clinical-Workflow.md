@@ -1,3 +1,5 @@
+Archived. Please make updates to this page on https://wiki.ohsu.edu/display/KDLBIO/Adding+or+Making+Changes+to+a+Clinical+Workflow
+
 **DO NOT MAKE CHANGES DIRECTLY TO WORKFLOWS OR TOOLS ON THE KCCGLXY GALAXY INSTANCE**
 
 **CHANGES SHOULD ALWAYS BE MADE ON KCCGLXYDEV FIRST, AND TESTED BEFORE DEPLOYING TO KCCGLXY OR KCCGLXYTEST**
